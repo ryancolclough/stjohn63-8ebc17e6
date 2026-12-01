@@ -165,3 +165,26 @@
   }
 }
 
+/* The phone menu rule positions every nav. Keep the FAQ shortcut bar in normal flow. */
+@media(max-width:980px){
+  nav.mobile-start-links{
+    position:static;
+    top:auto;
+    left:auto;
+    width:auto;
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:8px;
+    margin:0 0 12px;
+    padding:0;
+    background:transparent;
+    border:0;
+    align-items:stretch;
+    z-index:auto;
+  }
+
+  nav.mobile-start-links a{
+    width:auto;
+  }
+}
+
