@@ -1466,6 +1466,12 @@ footer a:hover{
   margin:0;
 }
 
+.events article a{
+  color:var(--brass2);
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+
 @media(max-width:1000px){
   .events{
     grid-template-columns:1fr;
