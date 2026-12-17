@@ -522,7 +522,7 @@ nav a.active{
       rgba(10,10,10,.25),
       rgba(10,10,10,.55)
     ),
-    url('assets/hero-stjohns-night.jpg');
+    url('assets/hero-stjohns-night.jpg?v=20261216');
 
   background-size:cover;
   background-position:center;
