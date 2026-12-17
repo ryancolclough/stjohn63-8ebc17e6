@@ -301,6 +301,7 @@
     table{width:100%;border-collapse:collapse;min-width:640px;background:rgba(0,0,0,.2)}
     table.masters,table.roster{min-width:0}
     table.masters td:first-child,table.masters th:first-child{white-space:nowrap;width:1%}
+    table.masters tr.masters-gap td{color:var(--muted);font-style:italic;}
     table.roster td,table.roster th{overflow-wrap:anywhere}
     th,td{text-align:left;padding:13px 14px;border-bottom:1px solid rgba(255,255,255,.075)}
     th{color:var(--brass-soft);text-transform:uppercase;letter-spacing:.16em;font-size:11px;background:rgba(200,164,93,.08)}
