@@ -66,6 +66,34 @@ check("Oct 16 has passed on Oct 17", passedToday === true);
 check("Oct 17 has not passed on Oct 17", stillToday === false);
 check("Nov 11 has not passed on Oct 17", future === false);
 
+function card(date) {
+  return {
+    date: date,
+    hidden: false,
+    parentNode: null,
+    getAttribute: function (name) {
+      return name === "data-date" ? date : null;
+    }
+  };
+}
+
+var shown = [card("2027-02-06"), card("2026-11-11"), card("2027-03-01"), card("2027-01-21"), card("2027-01-26")];
+var list = {
+  appendChild: function (node) {
+    var index = shown.indexOf(node);
+    if (index >= 0) shown.splice(index, 1);
+    shown.push(node);
+    return node;
+  }
+};
+shown.forEach(function (item) { item.parentNode = list; });
+meetings.hidePastEvents({
+  querySelectorAll: function () { return shown.slice(); }
+}, atToronto(2026, 12, 17, 12, 0));
+check("past November card stays hidden", shown.filter(function (item) { return item.date === "2026-11-11"; })[0].hidden === true);
+var visible = shown.filter(function (item) { return !item.hidden; }).map(function (item) { return item.date; });
+check("only the next three events stay visible", visible.join(",") === "2027-01-21,2027-01-26,2027-02-06");
+
 if (failed) {
   console.error(failed + " check(s) failed");
   process.exit(1);

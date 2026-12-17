@@ -128,8 +128,29 @@
   function hidePastEvents(root, now) {
     if (!root || !root.querySelectorAll) return;
     var when = now instanceof Date ? now : new Date(now);
+    var upcoming = [];
     root.querySelectorAll("[data-date]").forEach(function (card) {
-      if (eventHasPassed(card.getAttribute("data-date"), when)) card.hidden = true;
+      if (eventHasPassed(card.getAttribute("data-date"), when)) {
+        card.hidden = true;
+        return;
+      }
+      upcoming.push(card);
+    });
+    upcoming.sort(function (a, b) {
+      var left = a.getAttribute("data-date") || "";
+      var right = b.getAttribute("data-date") || "";
+      if (left < right) return -1;
+      if (left > right) return 1;
+      return 0;
+    });
+    var list = upcoming[0] && upcoming[0].parentNode;
+    if (list && list.appendChild) {
+      upcoming.forEach(function (card) {
+        list.appendChild(card);
+      });
+    }
+    upcoming.forEach(function (card, index) {
+      card.hidden = index >= 3;
     });
   }
 
