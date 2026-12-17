@@ -392,7 +392,11 @@
 .distinguished-brethren h3.distinguished-group:not(:first-of-type){
   margin-top:36px;
 }
-.distinguished-grid{grid-template-columns:repeat(4,minmax(0,1fr));}
+.distinguished-grid{grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch;}
+.distinguished-brethren .home-officer-card{display:flex;flex-direction:column;height:100%;}
+.distinguished-brethren .home-officer-card img{aspect-ratio:2 / 3;object-fit:cover;object-position:center top;}
+.distinguished-brethren .home-officer-card > p{margin-bottom:14px;}
+.distinguished-brethren .home-officer-card .bio-toggle{margin-top:auto;}
 .distinguished-brethren .bio-toggle,
 .officers-home-section .wm-feature .bio-toggle{
   margin-top:14px;
