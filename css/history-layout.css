@@ -51,14 +51,12 @@
   width:100%;
   height:auto;
   border:1px solid rgba(200,164,93,.35);
-  filter:sepia(.45);
 }
 
 .town-collage .seal{
   width:min(160px,100%);
   margin:0 auto;
   border:0;
-  filter:sepia(.2);
 }
 
 .town-panels{

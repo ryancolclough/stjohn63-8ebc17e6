@@ -250,11 +250,6 @@ nav a.active{
   object-fit:cover;
   object-position:center center;
 
-  filter:
-    brightness(.72)
-    contrast(1.08)
-    saturate(.95);
-
 }
 
 .hero-overlay,
@@ -263,21 +258,14 @@ nav a.active{
   position:absolute;
   inset:0;
 
-  background:
+  pointer-events:none;
 
+  background:
     linear-gradient(
       to right,
-      rgba(8,8,9,.96) 0%,
-      rgba(8,8,9,.82) 35%,
-      rgba(8,8,9,.28) 68%,
-      rgba(8,8,9,.08) 100%
-    ),
-
-    linear-gradient(
-      to top,
-      rgba(8,8,9,.7),
-      rgba(8,8,9,.05) 45%,
-      rgba(8,8,9,.58)
+      rgba(4,7,8,.62) 0%,
+      rgba(4,7,8,.28) 26%,
+      transparent 52%
     );
 
 }
@@ -298,6 +286,7 @@ nav a.active{
 .since{
 
   color:var(--brass2);
+  text-shadow:0 2px 14px rgba(0,0,0,.72);
 
   text-transform:uppercase;
   letter-spacing:.16em;
@@ -322,6 +311,8 @@ nav a.active{
 
   letter-spacing:.01em;
 
+  text-shadow:0 2px 18px rgba(0,0,0,.7);
+
 }
 
 .hero p{
@@ -335,6 +326,8 @@ nav a.active{
   font-size:1.05rem;
 
   margin:30px 0 34px;
+
+  text-shadow:0 2px 14px rgba(0,0,0,.65);
 
 }
 
@@ -518,19 +511,10 @@ nav a.active{
   min-height:395px;
 
   background:
-    linear-gradient(
-      rgba(10,10,10,.25),
-      rgba(10,10,10,.55)
-    ),
     url('assets/hero-stjohns-night.jpg');
 
   background-size:cover;
   background-position:center;
-
-  filter:
-    sepia(.35)
-    grayscale(.3)
-    brightness(.65);
 
   border-right:1px solid rgba(184,137,58,.2);
 
@@ -653,10 +637,6 @@ nav a.active{
   margin-bottom:18px;
 
   border:1px solid rgba(193,148,79,.12);
-
-  filter:
-    brightness(.92)
-    contrast(1.04);
 
   background:#151515;
 
@@ -923,27 +903,11 @@ footer a:hover{
   .hero-shade{
 
     background:
-
       linear-gradient(
-
-        to bottom,
-
-        rgba(8,8,9,.08),
-
-        rgba(8,8,9,.45) 42%,
-
-        rgba(8,8,9,.96)
-
-      ),
-
-      linear-gradient(
-
-        to right,
-
-        rgba(8,8,9,.62),
-
-        rgba(8,8,9,.06)
-
+        to top,
+        rgba(4,7,8,.78) 0%,
+        rgba(4,7,8,.4) 26%,
+        transparent 58%
       );
 
   }
@@ -1281,18 +1245,11 @@ footer a:hover{
   .hero-shade{
 
     background:
-
       linear-gradient(
-        to bottom,
-        rgba(8,8,9,.08),
-        rgba(8,8,9,.45) 42%,
-        rgba(8,8,9,.96)
-      ),
-
-      linear-gradient(
-        to right,
-        rgba(8,8,9,.62),
-        rgba(8,8,9,.06)
+        to top,
+        rgba(4,7,8,.78) 0%,
+        rgba(4,7,8,.4) 26%,
+        transparent 58%
       );
 
   }
@@ -1406,6 +1363,7 @@ footer a:hover{
   font-weight:500;
   line-height:1.2;
   color:#f7f1e6;
+  text-shadow:0 2px 14px rgba(0,0,0,.7);
 }
 
 /* UPCOMING EVENTS */

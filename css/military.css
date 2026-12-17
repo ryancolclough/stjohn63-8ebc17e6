@@ -20,7 +20,6 @@
 .honour-hero-mark img{
   width:min(210px,58%);
   height:auto;
-  filter:sepia(.45) contrast(1.05);
 }
 
 .honour-hero-copy{
